@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Portfolio.API", "Portfolio.API\Portfolio.API.csproj", "{8BFC8961-7FCA-4467-9EA3-CBA12E966838}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8A33454E-9179-49CE-8FA3-E3C15C0B4445} = {8A33454E-9179-49CE-8FA3-E3C15C0B4445}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Portfolio.Services", "..\Portfolio.Services\Portfolio.Services.csproj", "{8A33454E-9179-49CE-8FA3-E3C15C0B4445}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BFC8961-7FCA-4467-9EA3-CBA12E966838}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BFC8961-7FCA-4467-9EA3-CBA12E966838}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BFC8961-7FCA-4467-9EA3-CBA12E966838}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BFC8961-7FCA-4467-9EA3-CBA12E966838}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A33454E-9179-49CE-8FA3-E3C15C0B4445}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A33454E-9179-49CE-8FA3-E3C15C0B4445}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A33454E-9179-49CE-8FA3-E3C15C0B4445}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A33454E-9179-49CE-8FA3-E3C15C0B4445}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5091576C-5392-46C0-9AD5-AA0F07019DB2}
+	EndGlobalSection
+EndGlobal
